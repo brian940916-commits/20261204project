@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aero 產品與詢價整合平台</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="header-inner">
+        <a href="#/products" class="brand" data-route="/products">
+          <span class="brand-mark">A</span>
+          <span class="brand-text">
+            <strong>Aero 整合平台</strong>
+            <small>產品展示 × 客戶詢價 × 共用後台</small>
+          </span>
+        </a>
+
+        <nav class="app-nav" aria-label="主導覽列">
+          <a href="#/products" class="nav-link" data-route="/products">
+            產品展示
+          </a>
+          <a href="#/inquiry" class="nav-link" data-route="/inquiry">
+            客戶詢價
+            <span id="nav-draft-badge" class="nav-badge hidden">0</span>
+          </a>
+          <a href="#/admin" class="nav-link" data-route="/admin">
+            後台管理
+          </a>
+        </nav>
+
+        <div id="user-panel" class="user-panel"></div>
+      </div>
+    </header>
+
+    <main id="app-view" class="app-main">
+      <div class="container">
+        <div class="card loading-state">載入平台中...</div>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <div class="container footer-inner">
+        <span>Aero 產品與詢價整合平台 · 統一 App Shell SPA 架構</span>
+        <span class="muted">Jack（產品展示）× Merry（客戶詢價與後台）</span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
